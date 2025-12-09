@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Principal</title>
+    <link rel="stylesheet" href="{% static 'css/estilos.css' %}">
+    </head>
+<body>
+    <div class="logo">
+        <img src="{% static 'images/cruzeiro.png'%}" width="200" height="200" >
+        <h3>Cruzeiro Esporte Clube</h3>
+    </div>
+    <h1>Bem-vindo ao elenco do {{nome_do_time}}</h1>
+    <p>Nome do jogador: <strong>{{nome_do_jogador}}</strong></p>
+    <img src="{% static 'images/teixeira.jpeg' %}" width="200" height="200">
+
+    <h3>Troque seu ingresso pelos seguintes produtos:</h3>
+    <div class="produtos">
+        {% for produto in produtos %}
+            <p> {{produto}} </p>
+        {% endfor %}
+    </div>
+</body>
+</html>
